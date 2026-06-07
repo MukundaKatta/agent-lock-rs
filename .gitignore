@@ -1,0 +1,11 @@
+# Compiled output
+/target
+
+# Backtrace files
+*.log
+
+# Editor / OS noise
+.DS_Store
+
+# For libraries, Cargo.lock is conventionally not committed.
+Cargo.lock
